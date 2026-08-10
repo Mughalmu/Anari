@@ -1,0 +1,6 @@
+{
+  "name": "Style Cave Salon",
+  "description": "Style Cave Salon offers professional skin, hair, beauty, grooming and aesthetic services in Civic Center, Bahria Town, Rawalpindi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
